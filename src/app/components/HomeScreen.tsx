@@ -41,7 +41,7 @@ export function HomeScreen({ onVendorClick }: HomeScreenProps) {
       {/* Header */}
       <div className="bg-primary px-6 pt-4 pb-8 rounded-b-[32px] shadow-lg">
         <div className="mb-6">
-          <h1 className="text-white text-3xl mb-1">Order JE!</h1>
+          <h1 className="text-white text-3xl mb-1">Test JE!</h1>
           <p className="text-white/90 text-sm">Campus food & mart ordering</p>
         </div>
 
